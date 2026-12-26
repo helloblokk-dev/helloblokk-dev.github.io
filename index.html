@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mintaműhely – kézzel készült kerámia</title>
+<meta name="description" content="Kitalált kerámiaműhely mintaoldala: kézzel formált bögrék, tálak és vázák.">
+<link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+<header class="fej"><div class="sav">
+  <a class="jel" href="/"><img src="kepek/jel.svg" alt="" width="44" height="44">Mintaműhely</a>
+  <nav class="menu" aria-label="Fő menü"><a href="#kinalat">Kínálat</a><a href="#muhely">A műhely</a><a href="#nyitvatartas">Nyitvatartás</a><a href="#kapcsolat">Kapcsolat</a></nav>
+</div></header>
+<main>
+<section class="hos"><div class="sav">
+  <div>
+    <h1>Kézzel készült kerámia a mindennapokra</h1>
+    <p>Bögrék, tálak és vázák a műhelyünkből. Minden darabot kézzel formázunk és mázolunk.</p>
+    <a class="gomb" href="#kinalat">Megnézem a kínálatot</a>
+  </div>
+  <img src="kepek/hos.svg" alt="Rajz: egy váza, egy tál és egy bögre a polcon" width="560" height="440">
+</div></section>
+<section class="kinalat" id="kinalat"><div class="sav">
+  <h2>Amit a polcon talál</h2>
+  <div class="kartyak">
+    <article class="kartya"><img src="kepek/bogre.svg" alt="Rajz: terrakotta bögre" width="400" height="260"><div><h3>Bögrék</h3><p>Vastag falú, meleget tartó bögrék, több mázszínben.</p></div></article>
+    <article class="kartya"><img src="kepek/tal.svg" alt="Rajz: kék mázas tál" width="400" height="260"><div><h3>Tálak</h3><p>Levesnek, salátának vagy gyümölcsnek, három méretben.</p></div></article>
+    <article class="kartya"><img src="kepek/vaza.svg" alt="Rajz: zöld váza egy ággal" width="400" height="260"><div><h3>Vázák</h3><p>Egy szál virágnak és nagy csokornak is.</p></div></article>
+  </div>
+</div></section>
+<section class="muhely" id="muhely"><div class="sav">
+  <div><h2>A műhely</h2><p>Két koronggal és egy kemencével dolgozunk. Ha benéz hozzánk, megmutatjuk, hogyan lesz az agyagból bögre.</p></div>
+  <div id="nyitvatartas"><h2>Nyitvatartás</h2><table><tbody><tr><td>Kedd–péntek</td><td>10–18 óra</td></tr><tr><td>Szombat</td><td>10–14 óra</td></tr><tr><td>Vasárnap, hétfő</td><td>zárva</td></tr></tbody></table></div>
+</div></section>
+<section class="kapcs" id="kapcsolat"><div class="sav">
+  <h2>Írjon nekünk</h2>
+  <p>Kérdése van egy darabról, vagy egyedi készletet szeretne? Egy munkanapon belül válaszolunk.</p>
+  <form class="urlap" method="post" action="/kapcsolat.php">
+    <label for="nev">Név</label><input id="nev" name="nev" type="text" required>
+    <label for="email">E-mail-cím</label><input id="email" name="email" type="email" required>
+    <label for="uzenet">Üzenet</label><textarea id="uzenet" name="uzenet" rows="5" required></textarea>
+    <button type="submit">Üzenet küldése</button>
+  </form>
+</div></section>
+</main>
+<footer class="lab"><div class="sav"><p>Mintaműhely · Kitalált cég, a HelloBlokk saját mintaoldala.</p></div></footer>
+</body>
+</html>
